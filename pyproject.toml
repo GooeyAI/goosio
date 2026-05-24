@@ -1,0 +1,56 @@
+[project]
+name = "goosio"
+version = "0.0.1"
+description = "The open-source, drop-in replacement for Composio. A unified API that connects AI agents to hundreds of SaaS tools."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [
+    { name = "Gooey.AI", email = "hello@gooey.ai" },
+]
+keywords = [
+    "ai",
+    "agents",
+    "tools",
+    "composio",
+    "llm",
+    "openai",
+    "anthropic",
+    "function-calling",
+    "integrations",
+    "oauth",
+]
+classifiers = [
+    "Development Status :: 2 - Pre-Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+    "Django>=5.0",
+    "requests>=2.31",
+    "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+openai = ["openai>=1.0"]
+anthropic = ["anthropic>=0.30"]
+langchain = ["langchain-core>=0.3"]
+
+[project.urls]
+Homepage = "https://goosio.dev"
+Source = "https://github.com/GooeyAI/goosio"
+Issues = "https://github.com/GooeyAI/goosio/issues"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["goosio*"]
+exclude = ["assets*", "tests*"]
